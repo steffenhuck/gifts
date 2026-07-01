@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Gifts — A Play by steffen huck. The Institute for the Advancement of Dictatorships.">
+<title>Gifts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<script data-goatcounter="https://steffenhuck.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<style>
+  :root {
+    --paper: #100d08;
+    --ink: #e8dcc0;
+    --gold: #c9a24b;
+    --gold-dim: #8a6f34;
+    --muted: #7d7259;
+    --rule: #322a1a;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #100d08;
+    color: #e8dcc0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+    font-size: 21px;
+    line-height: 1.75;
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  /* ---- Scattered gifts background ---- */
+  #scatter {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .page {
+    position: relative;
+    z-index: 1;
+    max-width: 620px;
+    margin: 0 auto;
+    padding: 11vh 28px 14vh;
+  }
+
+  /* ---- Front matter ---- */
+  .front {
+    text-align: center;
+    margin-bottom: 9vh;
+  }
+
+  .emblem {
+    display: block;
+    margin: 0 auto 4vh;
+    width: 92px;
+    height: 92px;
+  }
+
+  h1.title {
+    font-weight: 500;
+    font-size: clamp(2.6rem, 10vw, 4.4rem);
+    letter-spacing: 0.12em;
+    margin: 0;
+    line-height: 1;
+    color: var(--gold);
+    padding-left: 0.12em;
+  }
+
+  .subtitle {
+    margin: 1.3em 0 0;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--muted);
+  }
+
+  .cast {
+    margin: 5vh auto 0;
+    font-size: 0.98rem;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    line-height: 1.9;
+  }
+
+  .cast .cast-label {
+    display: block;
+    font-style: italic;
+    font-size: 0.92rem;
+    color: var(--muted);
+    margin-bottom: 0.8em;
+  }
+
+  /* ---- Script ---- */
+  .stage {
+    margin: 0 0 1.9em;
+    font-style: italic;
+    color: var(--muted);
+    line-height: 1.65;
+  }
+
+  .speech {
+    margin: 0 0 1.5em;
+  }
+
+  .who {
+    display: block;
+    font-weight: 500;
+    font-size: 0.95rem;
+    letter-spacing: 0.06em;
+    color: var(--gold-dim);
+    margin-bottom: 0.14em;
+  }
+
+  .line {
+    display: block;
+    padding-left: 1.4em;
+    color: #e8dcc0;
+  }
+
+  .beat {
+    margin: 0 0 1.5em;
+    font-style: italic;
+    color: var(--muted);
+  }
+
+  /* ---- Footer ---- */
+  footer {
+    margin-top: 12vh;
+    padding-top: 4vh;
+    border-top: 1px solid var(--rule);
+    text-align: center;
+  }
+
+  footer a {
+    font-style: italic;
+    letter-spacing: 0.34em;
+    text-transform: lowercase;
+    font-size: 0.95rem;
+    color: var(--muted);
+    text-decoration: none;
+    padding-left: 0.34em;
+  }
+
+  footer a:hover { color: var(--gold); }
+
+  @media (max-width: 520px) {
+    body { font-size: 20px; }
+    .page { padding: 8vh 24px 11vh; }
+  }
+</style>
+</head>
+<body>
+
+  <svg id="scatter" aria-hidden="true" preserveAspectRatio="xMidYMid slice"></svg>
+
+  <div class="page">
+
+    <div class="front">
+      <!-- Emblem gift -->
+      <svg class="emblem" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <!-- box -->
+        <rect x="18" y="42" width="64" height="44" fill="#1c1710" stroke="#c9a24b" stroke-width="1.6"/>
+        <!-- lid -->
+        <rect x="13" y="33" width="74" height="12" fill="#221b12" stroke="#c9a24b" stroke-width="1.6"/>
+        <!-- vertical ribbon -->
+        <rect x="45" y="33" width="10" height="53" fill="#c9a24b" fill-opacity="0.85"/>
+        <!-- bow left -->
+        <path d="M50 33 C 40 20, 24 22, 30 31 C 34 37, 46 34, 50 33 Z" fill="none" stroke="#c9a24b" stroke-width="1.6"/>
+        <!-- bow right -->
+        <path d="M50 33 C 60 20, 76 22, 70 31 C 66 37, 54 34, 50 33 Z" fill="none" stroke="#c9a24b" stroke-width="1.6"/>
+        <!-- knot -->
+        <circle cx="50" cy="33" r="3.2" fill="#c9a24b"/>
+      </svg>
+
+      <h1 class="title">Gifts</h1>
+      <p class="subtitle">A Play</p>
+
+      <div class="cast">
+        <span class="cast-label">Cast</span>
+        The New Sultan &nbsp;·&nbsp; The First Student &nbsp;·&nbsp; Napoleon
+      </div>
+    </div>
+
+    <div class="script">
+
+      <p class="stage">(The lake-view classroom. The New Sultan stands at the front, near the end of his lesson. The students sit, the instructor and Napoleon among them.)</p>
+
+      <div class="speech"><span class="who">The New Sultan</span><span class="line">So, to summarize. Life is sometimes counterintuitive. Prison can work for you. A coup against you can work for you. These can be gifts in disguise. You just have to accept them. It's all in the craft, and in the will. I could have given up. I could have fled. I didn't. Instead, I went on the attack.</span></div>
+
+      <p class="beat">(A beat.)</p>
+
+      <div class="speech"><span class="who">The New Sultan</span><span class="line">And look at where I am now. I can think about my succession at leisure. Will it be my daughter? Will it be my son-in-law? The world is guessing while I enjoy the splendors of my palace.</span></div>
+
+      <div class="speech"><span class="who">The First Student</span><span class="line">But you ruined your currency on the way.</span></div>
+
+      <div class="speech"><span class="who">The New Sultan</span><span class="line">By design, my boy. By design. Think about what it did. It wiped out the debt. There are many, many who thank me for it every day.</span></div>
+
+      <div class="speech"><span class="who">The First Student</span><span class="line">There are others who struggle to feed themselves.</span></div>
+
+      <div class="speech"><span class="who">The New Sultan</span><span class="line">I gave them a new mosque. The greatest mosque of all.</span></div>
+
+      <div class="speech"><span class="who">The First Student</span><span class="line">Do you feed them there?</span></div>
+
+      <div class="speech"><span class="who">The New Sultan</span><span class="line">Yes, I do, my boy. I feed their spirit and their soul.</span></div>
+
+      <p class="beat">(A beat.)</p>
+
+      <div class="speech"><span class="who">Napoleon</span><span class="line">Are you never afraid?</span></div>
+
+      <div class="speech"><span class="who">The New Sultan</span><span class="line">I am in the best hands, the hands of God. But of course, I also have a food taster.</span></div>
+
+    </div>
+
+    <footer>
+      <a href="https://steffenhuck.github.io/">steffen huck</a>
+    </footer>
+
+  </div>
+
+  <script>
+    // Scatter small faint gifts across the fixed background.
+    const svg = document.getElementById('scatter');
+    const NS = 'http://www.w3.org/2000/svg';
+
+    function giftGroup(x, y, s, rot, op) {
+      const g = document.createElementNS(NS, 'g');
+      g.setAttribute('transform', `translate(${x},${y}) scale(${s}) rotate(${rot})`);
+      g.setAttribute('opacity', op);
+
+      const gold = '#c9a24b';
+
+      const box = document.createElementNS(NS, 'rect');
+      box.setAttribute('x', -9); box.setAttribute('y', -6);
+      box.setAttribute('width', 18); box.setAttribute('height', 13);
+      box.setAttribute('fill', '#1a140c');
+      box.setAttribute('stroke', gold); box.setAttribute('stroke-width', 0.7);
+      g.appendChild(box);
+
+      const lid = document.createElementNS(NS, 'rect');
+      lid.setAttribute('x', -11); lid.setAttribute('y', -9);
+      lid.setAttribute('width', 22); lid.setAttribute('height', 4);
+      lid.setAttribute('fill', '#211a10');
+      lid.setAttribute('stroke', gold); lid.setAttribute('stroke-width', 0.7);
+      g.appendChild(lid);
+
+      const rib = document.createElementNS(NS, 'rect');
+      rib.setAttribute('x', -1.6); rib.setAttribute('y', -9);
+      rib.setAttribute('width', 3.2); rib.setAttribute('height', 16);
+      rib.setAttribute('fill', gold); rib.setAttribute('fill-opacity', 0.8);
+      g.appendChild(rib);
+
+      const knot = document.createElementNS(NS, 'circle');
+      knot.setAttribute('cx', 0); knot.setAttribute('cy', -9);
+      knot.setAttribute('r', 1.4); knot.setAttribute('fill', gold);
+      g.appendChild(knot);
+
+      return g;
+    }
+
+    function layout() {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
+      while (svg.firstChild) svg.removeChild(svg.firstChild);
+
+      // deterministic-ish scatter using a seeded pseudo-random
+      let seed = 20260701;
+      function rnd() { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; }
+
+      const area = w * h;
+      const count = Math.max(14, Math.round(area / 46000));
+
+      for (let i = 0; i < count; i++) {
+        const x = rnd() * w;
+        const y = rnd() * h;
+        const s = 0.7 + rnd() * 1.5;
+        const rot = (rnd() - 0.5) * 34;
+        const op = 0.05 + rnd() * 0.10;   // very faint
+        svg.appendChild(giftGroup(x, y, s, rot, op));
+      }
+    }
+
+    layout();
+    let t;
+    window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(layout, 200); });
+  </script>
+
+</body>
+</html>
